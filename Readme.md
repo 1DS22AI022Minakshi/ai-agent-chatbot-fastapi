@@ -25,7 +25,7 @@ ai-agent-chatbot-with-fastapi/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/1DS22AI022Minakshi/ai-agent-chatbot-fastapi.git
 cd ai-agent-chatbot-with-fastapi
 ```
 
